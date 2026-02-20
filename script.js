@@ -49,12 +49,12 @@ function log() {
 
 
     function death() {
-        document.body.style.background='rgb(250, 163, 163)';
+        document.body.style.background='rgb(233, 163, 250)';
         const buttons = document.querySelectorAll('button');
         buttons.forEach(b => {
-            b.style.background='rgb(185, 72, 72)';
+            b.style.background='rgb(163, 72, 185)';
         });
-        document.querySelector('.calculator').style.background='rgb(238, 110, 110)';
+        document.querySelector('.calculator').style.background='rgb(212, 110, 238)';
     }
 
     function showResult(result) {
